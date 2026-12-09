@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="An Arduino Uno project modelling energy storage, voltage sensing, and output control.">
+  <title>Solar charge controller | Mopedi Hlongwane</title>
+  <link rel="icon" type="image/png" href="../../assets/snipxs-icon.png">
+  <link rel="stylesheet" href="../../assets/local-fonts.css">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/graphics.js" defer></script>
+</head>
+<body id="top" class="detail-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header" data-menu>
+    <div class="wrap header-layout">
+      <a class="wordmark" href="../../index.html" aria-label="snipxs, home"><span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <button class="button button-small menu-trigger" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button hidden>Menu</button>
+      <nav id="site-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="../../index.html#about">About</a><a href="../../index.html#projects">Projects</a><a href="../../index.html#blog">Blog</a><a href="../../index.html#terminal">Terminal</a><a class="mobile-github" href="https://github.com/snipxs">GitHub</a>
+      </nav>
+      <a class="button button-small header-github" href="https://github.com/snipxs">GitHub</a>
+    </div>
+  </header>
+  <main id="main-content" class="detail">
+    <article>
+      <header class="detail-header">
+        <a class="detail-back text-link" href="../../index.html#projects">Back to projects</a>
+        <p class="eyebrow"><span aria-hidden="true"></span> Embedded systems</p>
+        <h1>Solar charge controller</h1>
+        <p class="lead">An Arduino Uno project modelling energy storage, voltage sensing, and output control.</p>
+        <ul class="tags" aria-label="Technologies"><li>Arduino Uno</li><li>Embedded C++</li><li>PWM</li></ul>
+      </header>
+      <div class="project-art detail-art" aria-hidden="true"><canvas data-art="solar"></canvas><span>Solar charge controller</span></div>
+      <div class="prose">
+        <h2>The setup</h2>
+          <p>The project uses a solar-cell emulator for input and two capacitors for storage. Voltage dividers let the Arduino sample key points, and a relay changes how the capacitors are connected.</p>
+          <h2>Monitoring and control</h2>
+          <p>The software reads voltage measurements, controls the output with PWM, and shows settings on a small LCD. I used a variable load to explore how the measured voltage changed under different operating conditions.</p>
+          <h2>What I focused on</h2>
+          <p>Each decision depends on a reliable measurement and a clear switching condition. The project brought together analogue sensing, embedded code, and an interface for changing settings.</p>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-layout">
+      <a class="wordmark" href="../../index.html" aria-label="snipxs, home"><span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <p>© 2026 Mopedi Hlongwane</p>
+      <a class="text-link back-to-top" href="../../index.html#contact">Get in touch</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Mopedi Hlongwane. Computer engineering, cybersecurity and projects, with a blog and an interactive portfolio terminal.">
+  <title>Mopedi Hlongwane | snipxs</title>
+  <link rel="icon" type="image/png" href="./assets/snipxs-icon.png">
+  <link rel="stylesheet" href="./assets/local-fonts.css">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/site.js" defer></script>
+  <script src="./assets/graphics.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header" data-menu>
+    <div class="wrap header-layout">
+      <a class="wordmark" href="#top" aria-label="snipxs, home"><span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <button class="button button-small menu-trigger" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button hidden>Menu</button>
+      <nav id="site-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#terminal">Terminal</a>
+        <a class="mobile-github" href="https://github.com/snipxs">GitHub</a>
+      </nav>
+      <a class="button button-small header-github" href="https://github.com/snipxs">GitHub</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <section class="hero" aria-labelledby="home-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Portfolio</p>
+        <h1 id="home-heading">Mopedi<br>Hlongwane</h1>
+        <p class="hero-description">Computer engineering student intrested in cybersecurity and how systems behave when things break.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View projects</a>
+          <a class="button terminal-link" href="#terminal"><span aria-hidden="true" class="terminal-icon">&gt;_</span> Open terminal</a>
+        </div>
+      </div>
+
+      <figure class="logo-stage" aria-label="Rotating M and H staggered diagonally inside a circular crosshair">
+        <div class="stage-grid" aria-hidden="true"></div>
+        <button type="button" class="logo-artwork" aria-label="Pause logo motion" disabled>
+          <span class="logo-fallback" aria-hidden="true"></span>
+          <canvas class="logo-canvas" id="monogram" aria-hidden="true"></canvas>
+        </button>
+      </figure>
+    </section>
+
+    <div class="overview section-rule">
+      <section id="about" class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section-heading">About me<span class="heading-accent">.</span></h2>
+        <p class="location">Cape Town, South Africa</p>
+        <div class="about-copy">
+          <p>I’m a BEngTech Computer Engineering student at Cape Peninsula University of Technology. I’m interested in building and making the technologies we use more secure.</p>
+          <p>My lab work has taken me from configuring virtual routers to checking what a controller can see during a link failure. I’m building towards a career in cybersecurity.</p>
+          <ul class="tags" aria-label="Areas of interest">
+            <li>Cybersecurity</li><li>Networking</li><li>Linux</li><li>Python</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="terminal" class="terminal" aria-labelledby="terminal-heading">
+        <header class="terminal-bar">
+          <h2 id="terminal-heading"><span class="terminal-icon" aria-hidden="true">&gt;_</span> Terminal</h2>
+          <button type="button" id="terminal-clear" class="terminal-clear" hidden>Clear</button>
+        </header>
+        <div id="terminal-console" class="terminal-console" role="region" aria-label="Terminal screen" tabindex="0">
+          <div id="terminal-log" class="terminal-log" role="log" aria-live="polite" aria-relevant="additions" aria-label="Terminal output">
+            <p>Welcome to snipxs.</p>
+            <p class="log-note">Type <code>help</code> to see available commands.</p>
+          </div>
+          <form class="terminal-form" id="terminal-form" autocomplete="off">
+            <label for="terminal-input">
+              <span class="prompt-head" aria-hidden="true">┌──(<span class="prompt-user">mo@snipxs</span>)─[<span class="prompt-path">~</span>]</span>
+              <span class="sr-only">Terminal command</span>
+            </label>
+            <div class="terminal-entry">
+              <span class="prompt-sign" aria-hidden="true">└─<span class="prompt-dollar">$</span></span>
+              <div class="terminal-command-line">
+                <input id="terminal-input" type="text" placeholder=" " maxlength="100" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="enter" disabled>
+                <span class="terminal-cursor" aria-hidden="true"></span>
+              </div>
+            </div>
+          </form>
+          <noscript><p class="log-note">Enable JavaScript to use the terminal.</p></noscript>
+        </div>
+      </section>
+    </div>
+
+    <section id="projects" class="projects section-rule">
+      <div class="section-top">
+        <h2 class="section-heading">Projects<span class="heading-accent">.</span></h2>
+        <a class="text-link" href="https://github.com/snipxs">View GitHub profile</a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card-featured">
+          <a class="project-link" href="./projects/opendaylight-lab/index.html" aria-labelledby="project-odl">
+            <div class="project-art" aria-hidden="true"><canvas data-art="network"></canvas><span>OpenDaylight</span></div>
+            <div class="project-copy">
+              <h3 id="project-odl">OpenDaylight routing lab</h3>
+              <p>A three-router virtual network for exploring iBGP peering, route visibility, and link failure.</p>
+              <ul class="tags" aria-label="Technologies"><li>VyOS</li><li>GNS3</li><li>BGP</li></ul>
+              <span class="project-action">View project</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card project-card-with-photo">
+          <a class="project-link" href="./projects/night-court-3d/index.html" aria-labelledby="project-night">
+            <div class="project-copy">
+              <h3 id="project-night">Night Court 3D</h3>
+              <p>A browser basketball game built in pure WebGL and JavaScript, with a custom court and hoop.</p>
+              <ul class="tags" aria-label="Technologies"><li>WebGL</li><li>JavaScript</li></ul>
+              <span class="project-action">View project</span>
+            </div>
+            <div class="project-photo" aria-hidden="true">
+              <img src="./assets/night-court-gameplay.webp" alt="" width="760" height="422" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </article>
+        <article class="project-card">
+          <a class="project-link" href="./projects/solar-charge-controller/index.html" aria-labelledby="project-solar">
+            <div class="project-copy">
+              <h3 id="project-solar">Solar charge controller</h3>
+              <p>An Arduino project exploring voltage sensing, relay switching, and PWM control under a variable load.</p>
+              <ul class="tags" aria-label="Technologies"><li>Arduino Uno</li><li>Embedded C++</li></ul>
+              <span class="project-action">View project</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="blog" class="blog section-rule">
+      <div class="section-top">
+        <div>
+          <h2 class="section-heading">Blog<span class="heading-accent">.</span></h2>
+          <p class="section-description">Tech news by Mo</p>
+        </div>
+      </div>
+      <div class="blog-list">
+                <article>
+          <a class="blog-link" href="./blog/gta-vi-pc-port/index.html" aria-labelledby="post-gta-vi">
+            <div class="article-meta">
+              <span>Reverse engineering</span>
+              <span>2 min read</span>
+            </div>
+            <div class="article-summary">
+              <h3 id="post-gta-vi">How Fans Are Getting GTA VI Running on PC</h3>
+              <p>How fan projects translate Xbox features and graphics for Windows.</p>
+            </div>
+            <span class="blog-action">Read article</span>
+          </a>
+        </article>
+                <article>
+          <a class="blog-link" href="./blog/easyequities-hack/index.html" aria-labelledby="post-easyequities">
+            <div class="article-meta">
+              <span>Cloud security</span>
+              <span>2 min read</span>
+            </div>
+            <div class="article-summary">
+              <h3 id="post-easyequities">The EasyEquities Hack and the Week It Took to Get Back Online</h3>
+              <p>How EasyEquities contained a cloud intrusion and restored customer access.</p>
+            </div>
+            <span class="blog-action">Read article</span>
+          </a>
+        </article>
+        <article>
+          <a class="blog-link" href="./blog/bgp-next-hop/index.html" aria-labelledby="post-bgp">
+            <div class="article-meta"><span>Routing</span><span>2 min read</span></div>
+            <div class="article-summary"><h3 id="post-bgp">Why an established BGP session can still leave you without a route</h3><p>How to check what the peer advertised and whether the next hop is reachable.</p></div>
+            <span class="blog-action">Read article</span>
+          </a>
+        </article>
+        <article>
+          <a class="blog-link" href="./blog/link-failure-checklist/index.html" aria-labelledby="post-failure">
+            <div class="article-meta"><span>Lab notes</span><span>2 min read</span></div>
+            <div class="article-summary"><h3 id="post-failure">What I check when a lab link drops</h3><p>A simple way to record what changed and verify that traffic recovers.</p></div>
+            <span class="blog-action">Read article</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-rule">
+      <h2 class="section-heading">Get in touch<span class="heading-accent">.</span></h2>
+      <div class="contact-actions">
+        <a class="button button-primary" href="https://www.linkedin.com/in/mopedi-hlongwane-b5018b30a/">LinkedIn</a>
+        <a class="button" href="https://github.com/snipxs">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-layout">
+      <a class="wordmark" href="#top" aria-label="snipxs, back to top"><span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <p>© 2026 Mopedi Hlongwane</p>
+      <a class="text-link back-to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

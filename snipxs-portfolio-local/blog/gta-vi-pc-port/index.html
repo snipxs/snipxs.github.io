@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="How fan projects are using reverse engineering to get GTA VI running on Windows.">
+  <title>How Fans Are Getting GTA VI Running on PC | Mopedi Hlongwane</title>
+  <style>
+    /* Reading styles for opening this file by itself. The portfolio stylesheet takes precedence. */
+    @layer standalone {
+      :root {
+        color-scheme: dark;
+        --ground: #000000;
+        --panel: #16161A;
+        --line: #26262C;
+        --muted: #9CA3AF;
+        --text: #F3F4F6;
+        --accent-text: #E34A4A;
+        --sans: "Space Grotesk", system-ui, sans-serif;
+        --mono: "IBM Plex Mono", ui-monospace, monospace;
+        --edge: clamp(1.25rem, 5.3vw, 5rem);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; background: var(--ground); color: var(--muted); font: 1rem/1.6 var(--sans); }
+      h1, h2, p { margin: 0; }
+      h1, h2 { color: var(--text); letter-spacing: -.03em; }
+      a { color: inherit; text-underline-offset: .22em; }
+      a:focus-visible { outline: 2px solid var(--muted); outline-offset: 4px; }
+
+      .skip-link { position: absolute; top: 1rem; left: 1rem; padding: .5rem; background: var(--panel); }
+      .skip-link:not(:focus) { clip-path: inset(50%); }
+      .site-header { border-bottom: 1px solid var(--line); }
+      .wrap { width: min(76rem, calc(100% - 2 * var(--edge))); margin-inline: auto; }
+      .header-layout, .footer-layout, .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; }
+      .header-layout, .footer-layout { justify-content: space-between; }
+      .header-layout { min-height: 4.5rem; }
+      .footer-layout { padding-block: 1.45rem; }
+      .wordmark { color: var(--text); font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+      .wordmark-dot { color: var(--accent-text); }
+      .site-nav .mobile-github { display: none; }
+      .site-footer { background: var(--panel); border-top: 1px solid var(--line); font: .8125rem/1.4 var(--mono); }
+
+      .detail { width: min(47rem, calc(100% - 2 * var(--edge))); margin: clamp(2.6rem, 7vw, 6.5rem) auto 4rem max(var(--edge), calc((100% - 76rem) / 2)); }
+      .detail-header { border-bottom: 1px solid var(--line); padding-bottom: 1.6rem; margin-bottom: 1.65rem; }
+      .detail-back { display: inline-block; margin-bottom: 1.8rem; font: .875rem/1.45 var(--mono); }
+      .eyebrow { margin-bottom: .75rem; color: var(--accent-text); font: .875rem/1.5 var(--mono); letter-spacing: .105em; text-transform: uppercase; }
+      .detail h1 { font-size: clamp(2.4rem, 7vw, 5.2rem); line-height: 1.03; }
+      .prose { font-size: 1.125rem; overflow-wrap: anywhere; }
+      .prose h2 { margin: 1.8rem 0 .55rem; font-size: clamp(1.5rem, 3vw, 2.05rem); line-height: 1.2; }
+      .prose p + p { margin-top: .8rem; }
+      .prose a { color: var(--text); }
+    }
+  </style>
+  <link rel="icon" type="image/png" href="../../assets/snipxs-icon.png">
+  <link rel="stylesheet" href="../../assets/local-fonts.css">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="detail-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header" data-menu>
+    <div class="wrap header-layout">
+      <a class="wordmark" href="../../index.html" aria-label="snipxs, home">
+        <span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span>
+      </a>
+      <button class="button button-small menu-trigger" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button hidden>Menu</button>
+      <nav id="site-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#blog">Blog</a>
+        <a href="../../index.html#terminal">Terminal</a>
+        <a class="mobile-github" href="https://github.com/snipxs">GitHub</a>
+      </nav>
+      <a class="button button-small header-github" href="https://github.com/snipxs">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main-content" class="detail" tabindex="-1">
+    <article>
+      <header class="detail-header">
+        <a class="detail-back text-link" href="../../index.html#blog">Back to blog</a>
+        <p class="eyebrow"><span aria-hidden="true"></span> Reverse engineering · 2 min read · 7 December 2026</p>
+        <h1>How Fans Are Getting GTA VI Running on PC</h1>
+      </header>
+
+      <div class="prose">
+        <p>One of the first attempts to run GTA VI on Windows got as far as the opening mission. The title card showed up, the cutscene played and the audio worked, but most of the picture was black. That test, from a project called VIctory, shows how many things have to work at once before a console game runs on a PC. <a href="https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-ports-Leonida-offline-VIctory-leads-XCL-1560947/">(PC Games Hardware)</a></p>
+
+        <h2>What the fans are starting from</h2>
+        <p>Rockstar released GTA VI on PS5 and Xbox Series X|S on 19 November 2026. The fan projects began with a leaked Xbox build. The job is to work out which Xbox features the game relies on and rebuild them for Windows. <a href="https://www.rockstargames.com/VI/out-now">(Rockstar)</a></p>
+
+        <h2>What reverse engineering involves</h2>
+        <p>It means picking apart the compiled game to see how it works. In VIctory's case, a PC could already run much of the game's CPU code. The team wrote a compatibility layer to answer Xbox-specific calls on Windows. One piece of that is shader translation. Shaders are the small GPU programs that draw materials and lighting, and these had to be converted to work with DirectX 12. <a href="https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-ports-Leonida-offline-VIctory-leads-XCL-1560947/">(PC Games Hardware)</a></p>
+        <p>That's why a build can play audio and reach a mission while the screen stays dark. Every feature is its own milestone. A city street is also harder on the system than a menu, because the game has to keep loading and drawing new parts of the world as you move. <a href="https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-ports-Leonida-offline-VIctory-leads-XCL-1560947/">(PC Games Hardware)</a></p>
+
+        <h2>How far along are the ports?</h2>
+        <p>GitHub removed the original Project Leonida and VIctory repositories after Take-Two sent copyright notices. Follow-up projects, including ReVIctory and Larp, say they can render parts of the game world. In the 6 December update on the tracker I checked, the furthest-along project lets testers control a character in some areas. <a href="https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md">(GitHub)</a></p>
+        <p>What I'm waiting for is a test anyone can repeat on a named PC: start the game, finish a mission, save, then reload. That would say more about the port than any headline frame rate.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-layout">
+      <a class="wordmark" href="../../index.html" aria-label="snipxs, home">
+        <span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span>
+      </a>
+      <p>© 2026 Mopedi Hlongwane</p>
+      <a class="text-link back-to-top" href="../../index.html#contact">Get in touch</a>
+    </div>
+  </footer>
+</body>
+</html>
