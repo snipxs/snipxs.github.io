@@ -31,16 +31,26 @@
         <p class="eyebrow"><span aria-hidden="true"></span> Embedded systems</p>
         <h1>Solar charge controller</h1>
         <p class="lead">An Arduino Uno project modelling energy storage, voltage sensing, and output control.</p>
-        <ul class="tags" aria-label="Technologies"><li>Arduino Uno</li><li>Embedded C++</li><li>PWM</li></ul>
+        <ul class="tags" aria-label="Technologies"><li>Arduino Uno</li><li>C++</li><li>KiCad</li><li>TinkerCad</li><li>Digital Electronics</li></ul>
       </header>
-      <div class="project-art detail-art" aria-hidden="true"><canvas data-art="solar"></canvas><span>Solar charge controller</span></div>
+      <figure class="gameplay-shot">
+        <img src="../../assets/solar-schematic.png" alt="Solar charge controller circuit schematic and wiring layout in Tinkercad." width="760" height="422">
+        <figcaption>KiCad circuit schematic</figcaption>
+      </figure>
       <div class="prose">
         <h2>The setup</h2>
-          <p>The project uses a solar-cell emulator for input and two capacitors for storage. Voltage dividers let the Arduino sample key points, and a relay changes how the capacitors are connected.</p>
-          <h2>Monitoring and control</h2>
-          <p>The software reads voltage measurements, controls the output with PWM, and shows settings on a small LCD. I used a variable load to explore how the measured voltage changed under different operating conditions.</p>
-          <h2>What I focused on</h2>
-          <p>Each decision depends on a reliable measurement and a clear switching condition. The project brought together analogue sensing, embedded code, and an interface for changing settings.</p>
+        <p>The project uses a solar-cell emulator for input and two capacitors for storage. Voltage dividers let the Arduino sample key points, and a relay changes how the capacitors are connected.</p>
+        <figure class="gameplay-shot">
+          <img src="../../assets/solar-breadboard.png" alt="Physical breadboard prototype of the Arduino solar charge controller with LCD readout." width="760" height="422">
+          <figcaption>Breadboard prototype and LCD interface</figcaption>
+        </figure>
+        <h2>Monitoring and control</h2>
+        <p>The software reads voltage measurements, controls the output with PWM, and shows settings on a small LCD. I used a variable load to explore how the measured voltage changed under different operating conditions.</p>
+        <h2>What I focused on</h2>
+        <p>Each decision depends on a reliable measurement and a clear switching condition. The project brought together analogue sensing, embedded code, and an interface for changing settings.</p>
+        <div class="detail-actions">
+          <a class="button button-primary" href="https://www.tinkercad.com/things/jtIZgXxG7uE-solar-charge-controller-using-capacitors?sharecode=htRc0j14rSG4NEKR66bgYllTMWtWx3IRRdepR1Eztj4" target="_blank" rel="noopener noreferrer">Open Tinkercad simulation</a>
+        </div>
       </div>
     </article>
   </main>
