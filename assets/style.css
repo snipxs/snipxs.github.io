@@ -649,3 +649,21 @@ button:enabled { cursor: pointer; }
 .gameplay-shot { margin-bottom: 2rem; }
 .gameplay-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .gameplay-shot figcaption { margin-top: .5rem; color: var(--dim); font: .875rem/1.5 var(--mono); }
+
+.project-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.project-photo-pair img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 540px) {
+  .project-photo-pair {
+    grid-template-columns: 1fr;
+  }
+}

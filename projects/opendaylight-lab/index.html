@@ -33,19 +33,26 @@
         <p class="lead">A virtual lab for testing how a controller learns routes from a network of VyOS routers.</p>
         <ul class="tags" aria-label="Technologies"><li>OpenDaylight</li><li>VyOS</li><li>GNS3</li><li>BGP</li><li>IS-IS</li></ul>
       </header>
-      <div class="project-art detail-art" aria-hidden="true"><canvas data-art="network"></canvas><span>OpenDaylight routing lab</span></div>
+      <figure class="gameplay-shot">
+        <img src="../../assets/opendaylight-topology.png" alt="Three-router GNS3 network topology connected to the OpenDaylight SDN controller." width="760" height="422">
+        <figcaption>GNS3 three-router iBGP and OpenDaylight lab topology</figcaption>
+      </figure>
       <div class="prose">
         <h2>The setup</h2>
           <p>I built a three-router network in GNS3 and ran OpenDaylight on an Ubuntu VM. The VyOS routers used IS-IS to learn internal paths. A router and the controller peered over iBGP so I could inspect what the controller learned.</p>
           <h2>How I tested it</h2>
           <p>I checked the routers' adjacencies and routing tables, verified reachability with pings, and inspected the routes visible to the controller. I also used a link-down and link-restored scenario to examine how the network and its dashboard represented the same event.</p>
+          <figure class="gameplay-shot">
+            <img src="../../assets/opendaylight-terminal.png" alt="OpenDaylight controller terminal showing BGP peering status and route table visibility." width="760" height="422">
+            <figcaption>OpenDaylight controller terminal</figcaption>
+          </figure>
           <h2>What the lab helped me see</h2>
           <p>A route in a controller and reachability between endpoints tell you different things. Checking both helped me trace a problem to the part of the lab that was actually failing.</p>
           <p><a href="../../blog/bgp-next-hop/index.html">Read the BGP next-hop lab note</a></p>
       </div>
     </article>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer">s
     <div class="wrap footer-layout">
       <a class="wordmark" href="../../index.html" aria-label="snipxs, home"><span class="brand-crosshair" aria-hidden="true"><i></i><b></b></span>snipxs<span class="wordmark-dot" aria-hidden="true">.</span></a>
       <p>© 2026 Mopedi Hlongwane</p>
